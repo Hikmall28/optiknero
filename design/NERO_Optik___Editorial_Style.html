@@ -1,0 +1,643 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NERO Optik — Vision • Fashion • Passion</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b2b7345f4242f642===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1554C8',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#DAE2FF',
+        'on-primary-soft': '#001849',
+        'secondary': '#0B1B3A',
+        'on-secondary': '#FFFFFF',
+        'surface': '#FFFFFF',
+        'on-surface': '#0B1B3A',
+        'surface-low': '#F5F8FC',
+        'on-surface-low': '#0B1B3A',
+        'surface-container': '#EEF0FF',
+        'on-surface-container': '#0B1B3A',
+        'on-surface-variant': '#505F76',
+        'muted': '#64748B',
+        'outline': '#DFE2F2',
+        'outline-strong': '#B7C8E1',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-soft selection:text-on-primary-soft">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top White Navbar (Editorial Reference Style) -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Logo -->
+        <a href="#hero" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-10 h-10 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">eyeglasses</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-secondary tracking-tight leading-none">NERO</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider">Vision Fashion Passion</span>
+          </div>
+        </a>
+
+        <!-- Center Navigation -->
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#layanan" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Layanan</a>
+          <a href="#koleksi" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Koleksi</a>
+          <a href="#promo" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Promo</a>
+          <a href="#galeri" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Galeri</a>
+          <a href="#kontak" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Lokasi</a>
+        </nav>
+
+        <!-- Right Pill CTA -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a data-component-id="button-primary" data-component-type="button" data-component-variant="primary" data-wa-message="Halo NERO Optik, saya ingin membuat janji pemeriksaan mata atau konsultasi frame." href="#" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-full px-6 py-2.5 font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Periksa Mata &amp; WA</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-md bg-surface-low text-on-surface border border-outline hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-outline bg-surface px-page-margin py-gutter-md">
+        <nav aria-label="Navigasi mobile" class="flex flex-col gap-gutter-sm">
+          <a href="#layanan" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface hover:text-primary">Layanan</a>
+          <a href="#koleksi" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface hover:text-primary">Koleksi</a>
+          <a href="#promo" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface hover:text-primary">Promo</a>
+          <a href="#galeri" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface hover:text-primary">Galeri</a>
+          <a href="#kontak" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface hover:text-primary">Lokasi</a>
+          <a data-wa-message="Halo NERO Optik, saya ingin membuat janji pemeriksaan mata atau konsultasi frame." href="#" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary hover:bg-secondary rounded-full px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Periksa Mata &amp; WA</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Full-Bleed Editorial Hero Section -->
+      <section id="hero" class="relative bg-secondary text-on-secondary overflow-hidden">
+        <div class="max-w-7xl mx-auto px-page-margin py-16 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <!-- Translucent Pill Badge with Dot -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-4 py-1.5 rounded-full bg-secondary/80 border border-outline-strong/40 text-on-secondary font-label">
+              <span class="w-2 h-2 rounded-full bg-primary-soft shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="text-label-sm">Vision • Fashion • Passion</span>
+            </span>
+
+            <div class="flex flex-col gap-gutter-md">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-secondary text-balance">
+                Penglihatan jelas, tampil lebih <span class="text-primary-soft">percaya diri.</span>
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-primary-soft max-w-prose text-pretty">
+                Koleksi eyewear kurasi dari Porsche, BOSS, Majesty, David Beckham, dan Gentle Monster yang dipadukan dengan pemeriksaan mata menggunakan alat modern di NERO Optik.
+              </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md w-full sm:w-auto pt-2">
+              <!-- COMPONENT: button-with-icon -->
+              <a data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" data-wa-message="Halo NERO Optik, saya ingin membuat janji pemeriksaan mata atau konsultasi frame." href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary hover:bg-surface hover:text-secondary rounded-full px-7 py-3.5 font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pesan / Cek Mata via WA</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" href="#koleksi" class="inline-flex items-center justify-center gap-gutter-sm bg-transparent text-on-secondary border border-primary-soft/60 hover:bg-surface hover:text-secondary rounded-full px-7 py-3.5 font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Lihat Koleksi</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-xl overflow-hidden shadow-lg border border-outline-strong/30 bg-secondary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpgC7xEd0vPaV6mNTKs82i3tnThRmwt4Vrm9UlvpGDDrdIwdmhdCP0OxtQk1xPpodzaoe_9kK02ziRDf0aRkePTQlm4opck2jSjOLBe0Fb25pG2Ybz6DvfLZHZw-kFzIA4W801Tvw6-wam5ykhvpaU2DmihasP2Ml_H8VDFwaexEcl3HwXZIkwWMD8XlGsRp4JtwkWCRbfiGTI-d9pOPqdMDeA-a7PTYoeJ7mUccjDfYrzbREnUondvRk" alt="Neon box NERO Optik bertuliskan Vision Fashion Passion" class="w-full aspect-[4/3] object-cover object-center" data-stitch-original-src="508c5e7843681043===../../uploads/image-00e8c0.png">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Layanan & Keunggulan Section -->
+      <section id="layanan" class="bg-surface py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary text-balance">
+              Layanan &amp; Keunggulan NERO Optik
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Menggabungkan teknologi pemeriksaan mata modern dengan kurasi frame berkelas untuk kenyamanan visual sepanjang hari.
+            </p>
+          </div>
+
+          <div id="services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 items-stretch gap-gutter-lg">
+            <!-- Rendered from SERVICES constant -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Koleksi Unggulan Section -->
+      <section id="koleksi" class="bg-surface-low py-16 md:py-20 border-y border-outline">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-xl">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary text-balance">
+                Koleksi Unggulan
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Pilihan frame kacamata dan sunglasses populer. Klik tombol WhatsApp pada model yang Anda minati untuk cek ketersediaan dan harga.
+              </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <!-- COMPONENT: tabs-horizontal -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="shrink-0">
+              <div role="tablist" aria-label="Filter koleksi kacamata" class="inline-flex flex-wrap items-center gap-gutter-xs bg-surface p-1.5 rounded-full border border-outline">
+                <button role="tab" type="button" data-filter="all" aria-selected="true" class="filter-tab px-5 py-2 rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-md">Semua</span>
+                </button>
+                <button role="tab" type="button" data-filter="frame" aria-selected="false" class="filter-tab px-5 py-2 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-md">Frame Kacamata</span>
+                </button>
+                <button role="tab" type="button" data-filter="sunglasses" aria-selected="false" class="filter-tab px-5 py-2 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-md">Sunglasses</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 items-stretch gap-gutter-lg">
+            <!-- Rendered from CATALOG constant -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Banner Callout Pemeriksaan Mata -->
+      <section id="promo" class="bg-surface py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="bg-secondary text-on-secondary rounded-xl p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-8 flex flex-col items-start gap-gutter-md">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-4 py-1.5 rounded-full bg-primary-soft text-on-primary-soft font-label">
+                <span data-design-text-token="label-sm" class="text-label-sm">Promo Diskon 15%*</span>
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-secondary text-balance">
+                Pemeriksaan Mata dengan Alat Modern
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-primary-soft max-w-prose text-pretty">
+                Dapatkan hasil pengecekan mata yang presisi menggunakan mesin autorefraktometer modern, lengkap dengan konsultasi lensa minus, plus, silinder, dan antiradiasi blue ray.
+              </p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-outline-strong">
+                *Syarat dan ketentuan promo berlaku di outlet NERO Optik.
+              </p>
+            </div>
+            <div class="lg:col-span-4 flex lg:justify-end">
+              <a data-wa-message="Halo NERO Optik, saya ingin menjadwalkan pemeriksaan mata dengan alat modern dan menanyakan detail promo diskon 15%." href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary hover:bg-surface hover:text-secondary rounded-full px-7 py-4 font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+                <span data-design-text-token="label-lg">Jadwalkan Cek Mata</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galeri Toko Section -->
+      <section id="galeri" class="bg-surface-low py-16 md:py-20 border-t border-outline">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary text-balance">
+              Suasana &amp; Etalase Toko
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Kunjungi langsung outlet NERO Optik untuk mencoba berbagai koleksi frame dan berkonsultasi dengan tim kami.
+            </p>
+          </div>
+
+          <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+            <!-- Rendered from GALLERY constant -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Lokasi & Kontak Section -->
+      <section id="kontak" class="bg-surface py-16 md:py-20 border-t border-outline">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="bg-surface-low rounded-xl border border-outline p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary text-balance">
+                  Kunjungi NERO Optik
+                </h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Siap membantu kebutuhan penglihatan dan gaya Anda setiap hari.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                <div class="flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded-md bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_on</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">Alamat Outlet</h3>
+                    <p id="contact-address" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant"></p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded-md bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">schedule</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">Jam Operasional</h3>
+                    <p id="contact-hours" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-balance"></p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded-md bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">WhatsApp</h3>
+                    <p id="contact-phone" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums"></p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded-md bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_camera</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">Instagram</h3>
+                    <p id="contact-instagram" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant"></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <a data-wa-message="Halo NERO Optik, saya ingin menanyakan lokasi dan jam buka outlet hari ini." href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary hover:bg-secondary rounded-full px-6 py-3.5 font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Chat via WhatsApp</span>
+              </a>
+
+              <a id="maps-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-surface text-secondary border-2 border-secondary hover:bg-secondary hover:text-on-secondary rounded-full px-6 py-3.5 font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">map</span>
+                <span data-design-text-token="label-lg">Buka Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-on-secondary pt-8 pb-24 sm:pb-10">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-center sm:text-left">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-primary-soft">
+          © 2026 NERO Optik — Vision Fashion Passion.
+        </p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-outline-strong">
+          Optik Modern &amp; Koleksi Frame Pilihan
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a data-wa-message="Halo NERO Optik, saya ingin konsultasi." href="#" target="_blank" rel="noopener noreferrer" aria-label="Konsultasi cepat via WhatsApp" class="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center w-14 h-14 bg-whatsapp text-on-whatsapp hover:bg-secondary rounded-full shadow-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp">
+    <svg class="w-7 h-7 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-.984-.328-1.688-.641-2.969-1.281-4.906-4.266-5.047-4.453-.141-.188-1.203-1.609-1.203-3.063s.766-2.172 1.031-2.469c.266-.297.578-.375.781-.375h.563c.188 0 .438-.063.672.5.25.594.844 2.063.922 2.219.078.156.125.344.031.531-.094.188-.141.313-.297.484-.156.172-.313.391-.453.516-.141.141-.297.297-.125.594.172.297.766 1.266 1.641 2.047 1.125 1 2.078 1.313 2.375 1.469.297.141.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.719.813 2.016.953.297.141.484.219.563.344.078.125.078.734-.172 1.438z"></path>
+    </svg>
+  </a>
+
+  <script data-stitch-original-script="c0964e821ceb10be===../../uploads/image-9701a2.png|||c0964e821ceb10be===../../uploads/image-9701a2.png|||c0964e821ceb10be===../../uploads/image-9701a2.png|||c0964e821ceb10be===../../uploads/image-9701a2.png|||c0964e821ceb10be===../../uploads/image-9701a2.png|||b1959a917aa574ce===../../uploads/image-cc6dc7.png|||491ecc8b98ce0173===../../uploads/image-7af31b.png|||b1959a917aa574ce===../../uploads/image-cc6dc7.png|||c0964e821ceb10be===../../uploads/image-9701a2.png|||508c5e7843681043===../../uploads/image-00e8c0.png">
+    const CONFIG = {
+      WHATSAPP_NUMBER: "6281234567890",
+      WHATSAPP_DISPLAY: "+62 812-3456-7890",
+      ADDRESS: "Jl. Contoh Alamat No. 1, Jakarta",
+      OPENING_HOURS: "Senin – Minggu, 10.00 – 21.00 WIB",
+      INSTAGRAM: "@nerooptik",
+      MAPS_URL: "https://maps.google.com"
+    };
+
+    const SERVICES = [
+      {
+        icon: "visibility",
+        title: "Pemeriksaan Mata Modern",
+        description: "Cek mata akurat menggunakan alat autorefraktometer modern untuk hasil resep yang presisi."
+      },
+      {
+        icon: "eyeglasses",
+        title: "Koleksi Frame Berkelas",
+        description: "Tersedia berbagai model dari Porsche, BOSS, Majesty, David Beckham, Gentle Monster, dan lainnya."
+      },
+      {
+        icon: "wb_sunny",
+        title: "Sunglasses & Lensa",
+        description: "Perlindungan UV maksimal serta pemasangan lensa minus, plus, silinder, dan antiradiasi blue ray."
+      },
+      {
+        icon: "face",
+        title: "Konsultasi Gaya",
+        description: "Bantuan memilih bentuk frame yang paling pas dengan proporsi wajah dan kebutuhan aktivitasmu."
+      }
+    ];
+
+    const CATALOG = [
+      {
+        id: "porsche",
+        category: "frame",
+        categoryLabel: "Frame Kacamata",
+        title: "Frame Porsche",
+        subtitle: "Browline / Half-rim",
+        description: "Desain half-rim tegas dan ringan untuk tampilan profesional sehari-hari.",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrCdppiSFAtTfMF1Ly6VNjC9hM1NGH_JLK_dyqlq5wNnkyDqsDdWkLrJ08zriE_TjKR4a107E0AJGXbKO49WO71_OYgQnkQvpg6oVAhQbQu9r0jqkMzw5MjLtl_D1Jb8cvASdeYont-HW-MhP3cuBW5VdjEuIbGBcobrJKF3tr4mfUE7qbh7xZONMgxU-db2JYj6gAOdqjoUT6XA15Xin9KUSwOf7f1HbFunGpZ4Iit-u-NZG4nwSJQgYC4",
+        imagePosition: "object-top"
+      },
+      {
+        id: "boss",
+        category: "frame",
+        categoryLabel: "Frame Kacamata",
+        title: "Frame BOSS",
+        subtitle: "Tortoise Square",
+        description: "Motif tortoise klasik dengan siluet kotak yang rapi dan berkarakter.",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrCdppiSFAtTfMF1Ly6VNjC9hM1NGH_JLK_dyqlq5wNnkyDqsDdWkLrJ08zriE_TjKR4a107E0AJGXbKO49WO71_OYgQnkQvpg6oVAhQbQu9r0jqkMzw5MjLtl_D1Jb8cvASdeYont-HW-MhP3cuBW5VdjEuIbGBcobrJKF3tr4mfUE7qbh7xZONMgxU-db2JYj6gAOdqjoUT6XA15Xin9KUSwOf7f1HbFunGpZ4Iit-u-NZG4nwSJQgYC4",
+        imagePosition: "object-center"
+      },
+      {
+        id: "majesty",
+        category: "frame",
+        categoryLabel: "Frame Kacamata",
+        title: "Frame Majesty",
+        subtitle: "Classic Black",
+        description: "Frame hitam ramping serbaguna yang nyaman dipakai kuliah maupun kerja.",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrCdppiSFAtTfMF1Ly6VNjC9hM1NGH_JLK_dyqlq5wNnkyDqsDdWkLrJ08zriE_TjKR4a107E0AJGXbKO49WO71_OYgQnkQvpg6oVAhQbQu9r0jqkMzw5MjLtl_D1Jb8cvASdeYont-HW-MhP3cuBW5VdjEuIbGBcobrJKF3tr4mfUE7qbh7xZONMgxU-db2JYj6gAOdqjoUT6XA15Xin9KUSwOf7f1HbFunGpZ4Iit-u-NZG4nwSJQgYC4",
+        imagePosition: "object-center"
+      },
+      {
+        id: "david-beckham",
+        category: "frame",
+        categoryLabel: "Frame Kacamata",
+        title: "Frame David Beckham",
+        subtitle: "Acetate",
+        description: "Material acetate kokoh dengan lekuk modern dan detail engsel premium.",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrCdppiSFAtTfMF1Ly6VNjC9hM1NGH_JLK_dyqlq5wNnkyDqsDdWkLrJ08zriE_TjKR4a107E0AJGXbKO49WO71_OYgQnkQvpg6oVAhQbQu9r0jqkMzw5MjLtl_D1Jb8cvASdeYont-HW-MhP3cuBW5VdjEuIbGBcobrJKF3tr4mfUE7qbh7xZONMgxU-db2JYj6gAOdqjoUT6XA15Xin9KUSwOf7f1HbFunGpZ4Iit-u-NZG4nwSJQgYC4",
+        imagePosition: "object-bottom"
+      },
+      {
+        id: "gentle-monster",
+        category: "frame",
+        categoryLabel: "Frame Kacamata",
+        title: "Frame Gentle Monster",
+        subtitle: "Bold Square",
+        description: "Bingkai acetate tebal berstatement untuk gaya fashion yang menonjol.",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrCdppiSFAtTfMF1Ly6VNjC9hM1NGH_JLK_dyqlq5wNnkyDqsDdWkLrJ08zriE_TjKR4a107E0AJGXbKO49WO71_OYgQnkQvpg6oVAhQbQu9r0jqkMzw5MjLtl_D1Jb8cvASdeYont-HW-MhP3cuBW5VdjEuIbGBcobrJKF3tr4mfUE7qbh7xZONMgxU-db2JYj6gAOdqjoUT6XA15Xin9KUSwOf7f1HbFunGpZ4Iit-u-NZG4nwSJQgYC4",
+        imagePosition: "object-bottom"
+      },
+      {
+        id: "sunglasses",
+        category: "sunglasses",
+        categoryLabel: "Sunglasses",
+        title: "Koleksi Sunglasses",
+        subtitle: "UV Protection",
+        description: "Beragam model kotak, aviator modern, dan lensa gradasi pelindung sinar UV.",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrD94iqgbrX58CGQhPULDsiWjLlI4o77TVptqpWEnJSDCGPKOv_LsPOEtvVQzZKHN0SSvNg7B3mX_Am6FTqPIfzMs3pES116cXutazlnnCDNdpDAObc06uAn6ULQ7hygrNkoxnktbazUazO4OElkmelVyqhjjqcB70d7kYKjDcyTPrp1l5tdEX5wXt_lOPlVbPgjzRfjzkncBt2wpFtSa6bb0moG6Kbdgwra74AOFQKw1_rTDFBkvj8U8A",
+        imagePosition: "object-bottom"
+      }
+    ];
+
+    const GALLERY = [
+      {
+        src: "https://lh3.googleusercontent.com/aida/ALJJyrABoh-mplO6c2n3w2QQOxSPCN7Ho8xd8bAj2BDmRbAjKf9-P0lLHzn-HznrOix_D75pHiLpye65i4Wa1DywZ5DDNN99EeS6QDFsDCDKDJ3ney__Ps6h_dOF_-4hTcrmXDEtAB3_89ELaHVcRGRuQxbJl5mRtiQPtSc98Itk8ojFKnBiLCZ-Ka1e_GfO7YkQTYUCXxRCHiTrYudo8J-YWkvqcM7GOO2aYj4gHbSoHOHpbJcc3hBbKaIc4Y4",
+        alt: "Interior toko NERO Optik dengan etalase kaca dan rak frame"
+      },
+      {
+        src: "https://lh3.googleusercontent.com/aida/ALJJyrD94iqgbrX58CGQhPULDsiWjLlI4o77TVptqpWEnJSDCGPKOv_LsPOEtvVQzZKHN0SSvNg7B3mX_Am6FTqPIfzMs3pES116cXutazlnnCDNdpDAObc06uAn6ULQ7hygrNkoxnktbazUazO4OElkmelVyqhjjqcB70d7kYKjDcyTPrp1l5tdEX5wXt_lOPlVbPgjzRfjzkncBt2wpFtSa6bb0moG6Kbdgwra74AOFQKw1_rTDFBkvj8U8A",
+        alt: "Display rak sunglasses dan logo dinding biru NERO Optik"
+      },
+      {
+        src: "https://lh3.googleusercontent.com/aida/ALJJyrCdppiSFAtTfMF1Ly6VNjC9hM1NGH_JLK_dyqlq5wNnkyDqsDdWkLrJ08zriE_TjKR4a107E0AJGXbKO49WO71_OYgQnkQvpg6oVAhQbQu9r0jqkMzw5MjLtl_D1Jb8cvASdeYont-HW-MhP3cuBW5VdjEuIbGBcobrJKF3tr4mfUE7qbh7xZONMgxU-db2JYj6gAOdqjoUT6XA15Xin9KUSwOf7f1HbFunGpZ4Iit-u-NZG4nwSJQgYC4",
+        alt: "Koleksi 6 frame kacamata unggulan NERO Optik"
+      },
+      {
+        src: "https://lh3.googleusercontent.com/aida/ALJJyrCpgC7xEd0vPaV6mNTKs82i3tnThRmwt4Vrm9UlvpGDDrdIwdmhdCP0OxtQk1xPpodzaoe_9kK02ziRDf0aRkePTQlm4opck2jSjOLBe0Fb25pG2Ybz6DvfLZHZw-kFzIA4W801Tvw6-wam5ykhvpaU2DmihasP2Ml_H8VDFwaexEcl3HwXZIkwWMD8XlGsRp4JtwkWCRbfiGTI-d9pOPqdMDeA-a7PTYoeJ7mUccjDfYrzbREnUondvRk",
+        alt: "Neon box NERO Optik bertuliskan Vision Fashion Passion"
+      }
+    ];
+
+    function buildWhatsAppUrl(message) {
+      return `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    }
+
+    document.getElementById("services-grid").innerHTML = SERVICES.map((item) => `
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="elevated"
+        class="bg-surface rounded-lg border border-outline p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full"
+      >
+        <div class="w-12 h-12 rounded-md bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">${item.icon}</span>
+        </div>
+        <header class="flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-secondary">${item.title}</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">${item.description}</p>
+        </header>
+      </article>
+    `).join("");
+
+    document.getElementById("catalog-grid").innerHTML = CATALOG.map((item) => {
+      const waMsg = `Halo NERO Optik, saya mau tanya harga untuk koleksi ${item.title} (${item.subtitle}).`;
+      return `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          data-category="${item.category}"
+          class="catalog-card bg-surface rounded-lg border border-outline overflow-hidden shadow-sm flex flex-col justify-between h-full"
+        >
+          <div>
+            <div class="aspect-[4/3] bg-surface-low overflow-hidden border-b border-outline">
+              <img
+                src="${item.image}"
+                alt="${item.title} — ${item.subtitle}"
+                class="w-full h-full object-cover ${item.imagePosition}"
+              />
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container text-on-surface-container font-label text-label-sm">
+                  ${item.categoryLabel}
+                </span>
+                <span class="font-label text-label-sm text-primary">${item.subtitle}</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-secondary">${item.title}</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">${item.description}</p>
+              </header>
+            </div>
+          </div>
+          <footer class="px-gutter-lg pb-gutter-lg">
+            <a
+              href="${buildWhatsAppUrl(waMsg)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary hover:bg-secondary rounded-full px-4 py-3 font-label text-label-md transition-colors duration-state-change ease-state-change"
+            >
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-md">Tanya Harga via WA</span>
+            </a>
+          </footer>
+        </article>
+      `;
+    }).join("");
+
+    document.getElementById("gallery-grid").innerHTML = GALLERY.map((photo) => `
+      <div class="rounded-lg overflow-hidden border border-outline bg-surface shadow-sm">
+        <img
+          src="${photo.src}"
+          alt="${photo.alt}"
+          class="w-full aspect-[4/3] object-cover"
+        />
+      </div>
+    `).join("");
+
+    document.getElementById("contact-address").textContent = CONFIG.ADDRESS;
+    document.getElementById("contact-hours").textContent = CONFIG.OPENING_HOURS;
+    document.getElementById("contact-phone").textContent = CONFIG.WHATSAPP_DISPLAY;
+    document.getElementById("contact-instagram").textContent = CONFIG.INSTAGRAM;
+    document.getElementById("maps-link").href = CONFIG.MAPS_URL;
+
+    document.querySelectorAll("[data-wa-message]").forEach((el) => {
+      el.href = buildWhatsAppUrl(el.getAttribute("data-wa-message"));
+    });
+
+    const filterTabs = document.querySelectorAll(".filter-tab");
+    const catalogCards = document.querySelectorAll(".catalog-card");
+
+    filterTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const selected = tab.getAttribute("data-filter");
+        filterTabs.forEach((t) => {
+          const isActive = t === tab;
+          t.setAttribute("aria-selected", String(isActive));
+          t.classList.toggle("bg-primary", isActive);
+          t.classList.toggle("text-on-primary", isActive);
+          t.classList.toggle("text-on-surface-variant", !isActive);
+        });
+
+        catalogCards.forEach((card) => {
+          const cat = card.getAttribute("data-category");
+          const show = selected === "all" || cat === selected;
+          card.classList.toggle("hidden", !show);
+        });
+      });
+    });
+
+    const menuToggle = document.getElementById("mobile-menu-toggle");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const menuIcon = document.getElementById("mobile-menu-icon");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = !mobileMenu.classList.contains("hidden");
+      mobileMenu.classList.toggle("hidden", isOpen);
+      menuToggle.setAttribute("aria-expanded", String(!isOpen));
+      menuIcon.textContent = isOpen ? "menu" : "close";
+    });
+
+    document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuIcon.textContent = "menu";
+      });
+    });
+  </script>
+
+
+</body></html>

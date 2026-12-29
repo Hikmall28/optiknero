@@ -1,0 +1,6 @@
+{
+  "name": "NERO Optik",
+  "description": "Optik modern dengan koleksi frame pilihan dan layanan pemeriksaan mata presisi — Vision, Fashion, Passion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
